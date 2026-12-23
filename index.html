@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>By Hannah Grace | Social Media Management + Content Creation, NYC</title>
+<meta name="description" content="Hannah Aebli is a New York social media manager and content creator. Strategy, filming, editing, UGC and on-site event content for wellness, beauty, fashion and lifestyle brands.">
+<meta name="theme-color" content="#700C0C">
+<meta property="og:title" content="By Hannah Grace | your social, handled">
+<meta property="og:description" content="Social media management, UGC and NYC event content for brands that want to feel real online.">
+<meta property="og:image" content="img/stripes.jpg">
+<link rel="icon" type="image/png" href="img/by.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Covered+By+Your+Grace&family=Urbanist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#700C0C;--red2:#8d1a1a;--cream:#E7E4DE;--paper:#fbfaf7;--blue:#EAF4FF;--ink:#2b2020;--soft:#6d5f5d;--line:#e2dacd;--r:26px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font:400 17px/1.55 Urbanist,system-ui,sans-serif;color:var(--ink);background:var(--paper);overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,.serif{font-family:Italiana,serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:.95}
+.hw{font-family:"Covered By Your Grace",cursive;text-transform:lowercase;letter-spacing:0}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.stripes{background:repeating-linear-gradient(90deg,var(--blue) 0 34px,var(--cream) 34px 68px)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;border:1.5px solid var(--red);font:600 16px Urbanist;color:var(--red);background:transparent;text-decoration:none;cursor:pointer;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}.btn.p{background:var(--red);color:#fff}.btn.p:hover{background:var(--red2)}
+.btn.light{border-color:#fff;color:#fff}.btn.light.p{background:#fff;color:var(--red)}
+.tag{display:inline-block;padding:5px 14px;border-radius:999px;background:var(--blue);color:var(--red);font-weight:600;font-size:14px}
+:focus-visible{outline:3px solid #4a7fd0;outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:10px}
+
+/* nav */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,box-shadow .3s}
+header:not(.solid) .logo,header:not(.solid) nav a:not(.btn){color:#fff}header:not(.solid) .logo img{filter:brightness(0) invert(1)}header:not(.solid) .menu{color:#fff}header:not(.solid) nav a.btn{background:#fff;color:var(--red);border-color:#fff}
+@media(max-width:860px){header:not(.solid) nav ul a:not(.btn){color:var(--ink)}}
+header.solid{background:rgba(251,250,247,.92);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:400 22px Italiana;color:var(--red)}
+.logo img{height:40px}
+nav ul{display:flex;gap:26px;list-style:none}nav a{text-decoration:none;font-weight:600;font-size:15px}nav a:hover{color:var(--red)}
+.menu{display:none;background:none;border:0;font:600 16px Urbanist;color:var(--red);min-height:44px;padding:0 6px;cursor:pointer}
+@media(max-width:860px){nav ul{position:fixed;inset:68px 0 auto;flex-direction:column;gap:0;background:var(--paper);padding:8px 20px 20px;box-shadow:0 10px 20px #0001;display:none}nav ul.open{display:flex}nav li a{display:block;padding:14px 0;border-bottom:1px solid var(--line);font-size:18px}.menu{display:block}}
+
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;background:var(--red);color:#fff;overflow:hidden;display:grid;align-items:center;padding:110px 0 70px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(64px,11vw,150px)}
+.hero h1 .hw{display:block;font-size:.72em;margin:-.05em 0 0 .5em;transform:rotate(-4deg);color:#fbe8e8}
+.hero p.lead{font-size:clamp(18px,2vw,22px);max-width:30ch;margin:26px 0 30px;color:#f6e3e3}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+.scrolly{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);font-size:13px;letter-spacing:.2em;text-transform:uppercase;opacity:.7}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+.marquee{background:var(--cream);color:var(--red);overflow:hidden;border-block:1.5px solid var(--red);white-space:nowrap}
+.marquee div{display:inline-flex;gap:38px;padding:16px 0;animation:mq 30s linear infinite;font:400 28px Italiana;text-transform:uppercase}
+.marquee i{font:26px "Covered By Your Grace";font-style:normal}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+section{padding:110px 0}
+.head{display:flex;align-items:end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:44px}
+.head h2{font-size:clamp(48px,7vw,92px);color:var(--red)}
+.head h2 .hw{font-size:.75em;margin-left:.15em}
+.head p{max-width:46ch;color:var(--soft)}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.about .ph{position:relative}
+.about .ph img{border-radius:var(--r);aspect-ratio:4/5;object-fit:cover;width:100%}
+.sticker{position:absolute;background:var(--blue);color:var(--red);border-radius:50%;width:132px;height:132px;display:grid;place-items:center;text-align:center;font:24px/1 "Covered By Your Grace";transform:rotate(-12deg);box-shadow:0 10px 24px #700c0c33;right:-26px;bottom:40px;animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{transform:rotate(-6deg) translateY(-8px)}}
+.about h2{font-size:clamp(50px,7vw,88px);color:var(--red);margin-bottom:22px}
+.about p{margin-bottom:16px;max-width:58ch}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+@media(max-width:860px){.about .wrap{grid-template-columns:1fr}.sticker{right:10px}}
+
+/* numbers */
+.nums{background:var(--red);color:#fff;padding:80px 0}
+.nums .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.num{border-top:1.5px solid #ffffff55;padding-top:18px}
+.num b{display:block;font:400 clamp(48px,6vw,80px)/1 Italiana}
+.num span{display:block;margin-top:10px;color:#f3dada;max-width:24ch}
+@media(max-width:860px){.nums .grid{grid-template-columns:1fr 1fr}}
+
+/* work tabs */
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:34px}
+.tabs button{min-height:46px;padding:0 20px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font:600 15px Urbanist;cursor:pointer;color:var(--ink)}
+.tabs button[aria-selected=true]{background:var(--red);border-color:var(--red);color:#fff}
+.case{display:none;grid-template-columns:1fr 380px;gap:56px;align-items:center}
+.case.on{display:grid;animation:fade .5s}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}}
+.case h3{font:400 clamp(40px,5vw,64px)/1 Italiana;text-transform:uppercase;color:var(--red);margin:12px 0 18px}
+.case p{margin-bottom:14px;max-width:56ch}
+.case ul{list-style:none;margin:18px 0}
+.case li{padding:12px 0 12px 30px;border-top:1px solid var(--line);position:relative}
+.case li::before{content:"";position:absolute;left:4px;top:20px;width:10px;height:10px;border-radius:50%;background:var(--red)}
+.todo{display:inline-block;border:1.5px dashed var(--red);color:var(--red);border-radius:12px;padding:8px 14px;font-weight:600;font-size:14px;background:#fff6f6}
+@media(max-width:940px){.case{grid-template-columns:1fr}.case.on{display:grid}}
+
+/* phone */
+.phone{width:min(340px,100%);margin-inline:auto;aspect-ratio:9/18.5;border-radius:46px;background:#1d1414;padding:12px;box-shadow:0 30px 60px #700c0c40;position:relative}
+.screen{width:100%;height:100%;border-radius:36px;overflow:hidden;position:relative;background:#000;color:#fff}
+.screen video,.screen img{width:100%;height:100%;object-fit:cover}
+.ctrl{display:flex;justify-content:center;gap:10px;margin-top:18px}
+
+/* hero image */
+.heroimg{position:relative;justify-self:center;width:min(440px,100%)}
+.heroimg img{width:100%;border-radius:30px;box-shadow:0 30px 60px #0005;transition:transform .2s ease-out;aspect-ratio:4/5;object-fit:cover}
+.spin{position:absolute;left:-46px;bottom:-40px;width:150px;height:150px;animation:sp 18s linear infinite}
+.spin text{font:600 13px Urbanist;letter-spacing:3.2px;fill:#fff;text-transform:uppercase}
+@keyframes sp{to{transform:rotate(360deg)}}
+@media(max-width:860px){.spin{left:-10px;bottom:-30px;width:120px;height:120px}}
+/* rallee files */
+.arc{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 14px}
+.arc button{min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font:600 14px Urbanist;cursor:pointer;color:var(--ink)}
+.arc button[aria-pressed=true]{background:#6587A2;border-color:#6587A2;color:#fff}
+.arc button.dark{background:#111;color:#fff;border-color:#111}.arc button.dark[aria-pressed=true]{background:#111;outline:3px solid #F2CC94;outline-offset:2px}
+.phase{background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:18px 20px;min-height:120px}
+.phase b{display:block;font-size:18px;margin-bottom:6px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:18px}
+.stat{background:var(--red);color:#fff;border-radius:18px;padding:16px 18px}
+.stat b{display:block;font:400 36px/1 Italiana}.stat span{font-size:14px;color:#f3dada}
+.collage{position:relative;height:560px}
+.collage img{position:absolute;border-radius:24px;object-fit:cover;box-shadow:0 18px 40px #700c0c30;transition:transform .3s}
+.collage img:hover{transform:scale(1.03) rotate(0deg)!important;z-index:3}
+@media(max-width:940px){.collage{height:440px}}
+.ba{display:flex;gap:8px;justify-content:center;margin-top:14px}
+.bars{display:flex;align-items:end;gap:10px;height:200px;margin:20px 0 6px;padding-bottom:4px;border-bottom:1.5px solid var(--line)}
+.bars div{flex:1;display:flex;flex-direction:column;justify-content:end;align-items:center;gap:6px;height:100%}
+.bars i{display:block;width:100%;background:#9FBDD5;border-radius:10px 10px 4px 4px;height:0;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.bars div:last-child i{background:var(--red)}
+.bars small{font-weight:600;font-size:13px}
+.blbl{display:flex;gap:10px}.blbl span{flex:1;text-align:center;font-size:13px;color:var(--soft)}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.gal figure{position:relative;border-radius:24px;overflow:hidden}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gal figure:hover img{transform:scale(1.05)}
+.gal figcaption{position:absolute;left:12px;bottom:12px;background:#fff;color:var(--red);border-radius:999px;padding:6px 14px;font-weight:600;font-size:14px}
+.g1{grid-column:span 2;grid-row:span 2}.g2,.g3{grid-column:span 2}.g4{grid-column:span 2;grid-row:span 2}.g5,.g6{grid-column:span 2}
+@media(max-width:860px){.gal{grid-template-columns:1fr 1fr}.gal figure{grid-column:auto!important;grid-row:auto!important;aspect-ratio:3/4}}
+/* blackout */
+.glitch{animation:gl 2.4s infinite}@keyframes gl{0%,92%,100%{opacity:1}94%{opacity:.2}96%{opacity:.9}}
+
+/* finnmas */
+#fscreen video,#fscreen img{width:100%;height:100%;object-fit:cover;object-position:top}
+.fthumbs{display:flex;gap:8px;justify-content:center;margin-top:14px}
+.fthumbs button{width:52px;height:80px;border-radius:10px;overflow:hidden;border:2px solid transparent;padding:0;cursor:pointer;background:none}
+.fthumbs button[aria-pressed=true]{border-color:var(--red)}
+.fthumbs img{width:100%;height:100%;object-fit:cover;object-position:top}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1.5px solid var(--line);border-radius:var(--r);padding:30px;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s,border-color .3s}
+.card:hover{transform:translateY(-6px) rotate(-.5deg);box-shadow:0 20px 40px #700c0c1a;border-color:var(--red)}
+.card .n{font:26px "Covered By Your Grace";color:var(--red)}
+.card h3{font:400 38px/1 Italiana;text-transform:uppercase;color:var(--red);margin:6px 0 12px}
+.card p{color:var(--soft);margin-bottom:14px}
+.card ul{list-style:none;columns:1;margin-bottom:20px}
+.card li{padding:7px 0;border-top:1px solid var(--line);font-size:15px}
+.card .btn{margin-top:auto;align-self:flex-start}
+@media(max-width:940px){.svc{grid-template-columns:1fr}}
+
+/* reels */
+.reels{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,250px);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:16px}
+.reel{scroll-snap-align:start;border-radius:22px;overflow:hidden;position:relative;aspect-ratio:9/16;background:var(--red);color:#fff}
+.reel video,.reel img{width:100%;height:100%;object-fit:cover}
+.reel .cap{position:absolute;inset:auto 0 0;padding:44px 16px 16px;background:linear-gradient(transparent,#000a)}
+.reel .cap b{display:block;font-size:17px}.reel .cap small{opacity:.85}
+.reel{cursor:pointer}.rnav{display:flex;gap:8px}.rnav .btn{width:48px;padding:0;justify-content:center}.snd{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:#fffe;color:var(--red);display:grid;place-items:center;cursor:pointer;box-shadow:0 4px 14px #0003}
+.reel.empty{background:repeating-linear-gradient(90deg,var(--blue) 0 22px,var(--cream) 22px 44px);color:var(--red);display:grid;place-items:center;text-align:center;padding:20px}
+.reel.empty .cap{position:static;background:none;padding:0}
+.reel.empty small{display:block;margin-top:8px}
+
+/* brands */
+.brands{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 40px;font:400 clamp(26px,3vw,38px) Italiana;text-transform:uppercase;color:var(--red);text-align:center}
+.brands span{opacity:.85;transition:opacity .2s,transform .2s}.brands span:hover{opacity:1;transform:scale(1.06)}
+
+/* match */
+.match{background:var(--red);color:#fff;border-radius:40px;padding:56px clamp(24px,5vw,70px);display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.match h2{font-size:clamp(44px,6vw,76px)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+.chips button{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #ffffff88;background:transparent;color:#fff;font:600 15px Urbanist;cursor:pointer}
+.chips button[aria-pressed=true]{background:#fff;color:var(--red);border-color:#fff}
+.result{background:#fff;color:var(--ink);border-radius:26px;padding:28px;min-height:220px}
+.result h3{font:400 34px/1 Italiana;text-transform:uppercase;color:var(--red);margin:8px 0 10px}
+@media(max-width:860px){.match{grid-template-columns:1fr}}
+
+/* contact */
+.contact{text-align:center}
+.contact h2{font-size:clamp(60px,10vw,140px);color:var(--red)}
+.contact h2 .hw{display:block;font-size:.6em;margin-top:-.1em}
+.contact .mail{display:inline-block;margin:30px 0 26px;font:600 clamp(22px,3vw,34px) Urbanist;color:var(--red);text-decoration:none;border-bottom:2px solid var(--red)}
+.contact .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+footer{background:var(--red);color:#f3dada;padding:34px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer img{height:56px}
+
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="top"><div class="wrap">
+  <a class="logo" href="#main" aria-label="By Hannah Grace, home"><img src="img/by.png" alt=""><span>By Hannah Grace</span></a>
+  <nav aria-label="Main"><button class="menu" aria-expanded="false" aria-controls="nl">Menu</button>
+    <ul id="nl"><li><a href="#about">About</a></li><li><a href="#work">Work</a></li><li><a href="#onsite">On-site</a></li><li><a href="#services">Services</a></li><li><a href="#contact" class="btn p" style="min-height:42px">Work with me</a></li></ul>
+  </nav>
+</div></header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Your social<span class="hw">handled.</span></h1>
+      <p class="lead">Social media management, content and UGC for wellness, beauty, fashion and lifestyle brands. Strategy to posting, out of New York.</p>
+      <div class="row"><a class="btn light p" href="#contact">Work with me</a><a class="btn light" href="#work">See the work</a></div>
+    </div>
+    <div class="heroimg rv in"><img id="hi" src="img/stripes.jpg" alt="Hannah Aebli with the By Hannah Grace logo">
+      <svg class="spin" viewBox="0 0 150 150" aria-hidden="true"><defs><path id="cp" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs><text><textPath href="#cp">social media · content · nyc · ugc · </textPath></text></svg>
+    </div>
+  </div>
+  <div class="scrolly" aria-hidden="true">scroll</div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div>
+  <span>Strategy</span><i>✦</i><span>Content creation</span><i>✦</i><span>Filming + editing</span><i>✦</i><span>Community</span><i>✦</i><span>UGC</span><i>✦</i><span>NYC events</span><i>✦</i><span>Trend research</span><i>✦</i>
+  <span>Strategy</span><i>✦</i><span>Content creation</span><i>✦</i><span>Filming + editing</span><i>✦</i><span>Community</span><i>✦</i><span>UGC</span><i>✦</i><span>NYC events</span><i>✦</i><span>Trend research</span><i>✦</i>
+</div></div>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="ph rv"><img src="img/contact.jpg" alt="Hannah Aebli sitting on brownstone steps"><div class="sticker">4+ years<br>in social</div></div>
+    <div class="rv">
+      <h2>About <span class="hw">me</span></h2>
+      <p><b>Hi, I'm Hannah.</b> I'm a social media marketer and content creator with 4+ years of experience building brands through strategy, content creation, influencer partnerships, community and event coverage.</p>
+      <p>Since 2022 I've worked in marketing across fashion, wellness, lifestyle and creative brands, helping them grow online with content that feels elevated and real at the same time.</p>
+      <p>I do strategy and execution. I don't just make content that looks good: I make content built to grow community, lift engagement, sharpen brand identity and drive real results.</p>
+      <div class="pills"><span class="tag">Instagram</span><span class="tag">TikTok</span><span class="tag">Community</span><span class="tag">UGC</span><span class="tag">Creator programs</span><span class="tag">Event content</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="nums" aria-label="Results">
+  <div class="wrap grid">
+    <div class="num rv"><b data-to="309" data-suf="K">0</b><span>views for b.tempt'd, up 13% on the period before</span></div>
+    <div class="num rv"><b data-to="279.3" data-suf="K" data-dec="1">0</b><span>monthly Instagram views for Rallee in launch month</span></div>
+    <div class="num rv"><b data-to="32" data-suf="K">0</b><span>TikTok followers for Finn, up from 15K in one year</span></div>
+    <div class="num rv"><b data-to="800" data-suf="+">0</b><span>creators in the affiliate community I helped scale</span></div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="head rv"><h2>The <span class="hw">work</span></h2><p>A few campaigns and accounts I've run end to end, from the idea to the posting schedule.</p></div>
+    <div class="tabs" role="tablist" aria-label="Case studies">
+      <button role="tab" aria-selected="true" aria-controls="c1" id="t1">The Rallee Files</button>
+      <button role="tab" aria-selected="false" aria-controls="c5" id="t5">b.tempt'd</button>
+      <button role="tab" aria-selected="false" aria-controls="c3" id="t3">Rallee Gummies</button>
+      <button role="tab" aria-selected="false" aria-controls="c4" id="t4">Finn Wellness</button>
+      <button role="tab" aria-selected="false" aria-controls="c2" id="t2">12 Days of Finnmas</button>
+    </div>
+
+    <article class="case on" id="c1" role="tabpanel" aria-labelledby="t1">
+      <div>
+        <span class="tag">Rallee Gummies · Walmart launch · Fall 2026</span>
+        <h3>The Rallee files</h3>
+        <p>Rallee was going into Walmart, first in Florida and Texas, then nationwide. Instead of one "we're in Walmart!" post, I built the launch as a two-act mystery told through founder stories: clues, not answers. Then, right at the peak, the account went dark on purpose.</p>
+        <p style="font-weight:600;margin-top:16px">Tap through the campaign:</p>
+        <div class="arc" id="arc"></div>
+        <div class="phase" id="phase" aria-live="polite"></div>
+        <div class="stats">
+          <div class="stat"><b>279.3K</b><span>Instagram views in launch month</span></div>
+          <div class="stat"><b>+141%</b><span>views vs. the month before</span></div>
+        </div>
+      </div>
+      <div class="collage" aria-label="Walmart launch photos">
+        <img src="img/wm-cart.jpg" alt="Hannah in a Walmart cart holding up Rallee" style="width:58%;left:0;top:0;transform:rotate(-3deg)">
+        <img src="img/wm-store.jpg" alt="Hannah outside Walmart with three Rallee cans" style="width:52%;right:0;top:18%;transform:rotate(4deg);z-index:2">
+        <img src="img/rl-bag.jpg" alt="Three Rallee cans in a Walmart bag" style="width:62%;left:6%;bottom:4%;transform:rotate(-1deg);z-index:2">
+      </div>
+    </article>
+
+    <article class="case" id="c5" role="tabpanel" aria-labelledby="t5">
+      <div>
+        <span class="tag">b.tempt'd by Wacoal · Social media management + content</span>
+        <h3>b.tempt'd</h3>
+        <p>A fresh direction for an everyday intimates brand: fewer polished catalog shots, more content that feels like a friend's feed. Clear text hooks, styling ideas and fit education, made to stop the scroll and get saved.</p>
+        <ul>
+          <li><b>309K views</b>, up 13% on the period before</li>
+          <li>A new grid built around hooks like "one bra, 5 outfits"</li>
+        </ul>
+      </div>
+      <div>
+        <div class="phone" style="aspect-ratio:auto;border-radius:30px;padding:10px"><div class="screen" style="border-radius:22px;background:#fff"><img id="baimg" src="img/grid-after.jpg" alt="b.tempt'd Instagram grid after"></div></div>
+        <div class="ba" role="group" aria-label="Compare the grid"><button class="btn" data-ba="before" aria-pressed="false">From this</button><button class="btn p" data-ba="after" aria-pressed="true">To this</button></div>
+      </div>
+    </article>
+
+<article class="case" id="c2" role="tabpanel" aria-labelledby="t2">
+      <div>
+        <span class="tag">Finn · Holiday 2026 · <a href="https://finnmas.petfinn.com/" target="_blank" rel="noopener" style="color:inherit">finnmas.petfinn.com ↗</a></span>
+        <h3>12 days of Finnmas</h3>
+        <p>Most brands run "12 days" as twelve giveaways and promo codes. We flipped it. Finnmas was a free daily photo game: a new door opened every morning, pups uploaded a themed photo, and the app turned it into a custom holiday card in Finn's voice. Sharing earned points toward real prizes, so the community did the marketing.</p>
+        <div class="stats">
+          <div class="stat"><b>356</b><span>creator posts from 42 accounts</span></div>
+          <div class="stat"><b>125.5K</b><span>views on creator posts</span></div>
+          <div class="stat"><b>~$126K</b><span>earned media value (Archive estimate)</span></div>
+          <div class="stat"><b>+124.6%</b><span>Finn views over the campaign month</span></div>
+        </div>
+              </div>
+      <div>
+        <div class="phone"><div class="screen" id="fscreen"><video id="fvid" muted loop playsinline autoplay preload="metadata" poster="work/finnmas-app.jpg" src="work/finnmas-app.mp4" aria-label="Finnmas app home page tour"></video><img id="fimg" alt="" hidden></div></div>
+        <div class="fthumbs" role="group" aria-label="App screens">
+          <button aria-pressed="true" data-v="1"><img src="work/finnmas-app.jpg" alt="Home page tour"></button>
+          <button aria-pressed="false" data-s="fm-doors"><img src="img/fm-doors.jpg" alt="All 12 doors"></button>
+          <button aria-pressed="false" data-s="fm-card"><img src="img/fm-card.jpg" alt="A finished holiday card"></button>
+          <button aria-pressed="false" data-s="fm-wrap"><img src="img/fm-wrap.jpg" alt="Wrap-up page"></button>
+          <button aria-pressed="false" data-s="fm-portrait"><img src="img/fm-portrait.jpg" alt="Illustrated portrait"></button>
+        </div>
+      </div>
+    </article>
+
+    
+
+    <article class="case" id="c3" role="tabpanel" aria-labelledby="t3">
+      <div>
+        <span class="tag">Rallee Gummies · Social media management + content</span>
+        <h3>Rallee Gummies</h3>
+        <p>Instagram strategy and content for an energy gummy brand, with a founder-led, phone-shot approach that lets Georgie's personality carry the brand.</p>
+        <ul>
+          <li>Monthly views grew from 59K in June to 279.3K in November</li>
+          <li>Accounts reached grew from 18.5K to 44K a month</li>
+          <li>Views up 4.7x in five months</li>
+        </ul>
+      </div>
+      <div>
+        <p class="hw" style="font-size:28px;color:var(--red)">monthly instagram views</p>
+        <div class="bars" id="bars"><div><small>59K</small><i data-h="21"></i></div><div><small>90.6K</small><i data-h="32"></i></div><div><small>120.8K</small><i data-h="43"></i></div><div><small>115.9K</small><i data-h="41"></i></div><div><small>115.9K</small><i data-h="41"></i></div><div><small>279.3K</small><i data-h="100"></i></div></div>
+        <div class="blbl"><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span></div>
+      </div>
+    </article>
+
+    <article class="case" id="c4" role="tabpanel" aria-labelledby="t4">
+      <div>
+        <span class="tag">Finn Wellness · Strategy, TikTok, community</span>
+        <h3>Finn Wellness</h3>
+        <p>Community-first storytelling and short-form video for a vet-backed dog supplement brand, plus the creator program behind it.</p>
+        <ul>
+          <li>Grew TikTok from 15K to 32K in one year</li>
+          <li>Helped scale the TikTok Shop affiliate community to 800+ creators</li>
+          <li>298K views in 30 days, up 124.6%</li>
+        </ul>
+      </div>
+      <div><div class="phone"><div class="screen" style="background:#161345;display:grid;place-items:center;text-align:center;padding:30px"><div><p class="serif" style="font-size:70px;color:#FF7F00">15K→32K</p><p style="margin-top:10px">TikTok followers in a year</p></div></div></div></div>
+    </article>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="head rv"><h2>Services</h2><p>Pick one or combine them. Every package starts with a quick call so it fits what you actually need.</p></div>
+    <div class="svc">
+      <div class="card rv"><span class="n">01</span><h3>Full social media management</h3><p>Ongoing strategy and a consistent presence, handled.</p>
+        <ul><li>Social media strategy</li><li>Content planning + creative direction</li><li>Content creation + caption writing</li><li>Community management</li><li>Trend research</li><li>Posting + scheduling</li><li>Influencer coordination</li><li>Monthly analytics reporting</li></ul>
+        <a class="btn p" href="#contact" data-pick="mgmt">Start here</a></div>
+      <div class="card rv"><span class="n">02</span><h3>UGC content creation</h3><p>Authentic, high-converting content made for your brand.</p>
+        <ul><li>Product demos + try-ons</li><li>Lifestyle + wellness integration</li><li>Voiceover videos</li><li>Trending TikTok concepts</li><li>Aesthetic product content</li><li>Photography + short-form video</li></ul>
+        <a class="btn p" href="#contact" data-pick="ugc">Book UGC</a></div>
+      <div class="card rv"><span class="n">03</span><h3>On-site event content</h3><p>Your event, captured in real time. NYC local.</p>
+        <ul><li>BTS content filming</li><li>Event recap videos</li><li>Instagram Stories coverage</li><li>TikTok + Reels filming</li><li>Creator + influencer coverage</li><li>Quick-turnaround edits</li></ul>
+        <a class="btn p" href="#contact" data-pick="event">Book an event</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="onsite" style="padding-top:0">
+  <div class="wrap">
+    <div class="head rv"><h2>On-site <span class="hw">content</span></h2><p>Events, launches and pop-ups, filmed live in New York and turned around fast.</p></div>
+    <div class="gal rv">
+      <figure class="g1"><img src="img/mc-artist.jpg" alt="Makeup artist working on a guest at a master class" loading="lazy"><figcaption>Makeup master class</figcaption></figure>
+      <figure class="g2"><img src="img/mc-mirror.jpg" alt="Guest applying blush at a makeup master class" loading="lazy"></figure>
+      <figure class="g3"><img src="img/mc-bags.jpg" alt="Gift bags with makeup products" loading="lazy"></figure>
+      <figure class="g4"><img src="img/wm-store.jpg" alt="Hannah outside Walmart with Rallee" loading="lazy"><figcaption>Walmart launch</figcaption></figure>
+      <figure class="g5"><img src="img/wm-cart.jpg" alt="Hannah in a Walmart cart with Rallee" loading="lazy"></figure>
+      <figure class="g6"><img src="img/rl-bag.jpg" alt="Rallee cans in a Walmart bag" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="head rv"><h2>Reels <span class="hw">reel</span></h2><p>Brand videos, UGC and event recaps. Hover to play, tap the speaker for sound.</p><div class="rnav"><button class="btn" data-r="-1" aria-label="Previous reels">&larr;</button><button class="btn p" data-r="1" aria-label="Next reels">&rarr;</button></div></div>
+    <div class="reels" id="reels" tabindex="0" aria-label="Video examples"></div>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap">
+    <p class="hw" style="text-align:center;font-size:30px;color:var(--soft);margin-bottom:20px">brands i've worked with</p>
+    <div class="brands rv"><span>Finn Wellness</span><span>Rallee Gummies</span><span>Our Third Place</span><span>Wacoal · b.tempt'd</span><span>Adisa Studio</span><span>Kopari</span><span>Eleni's Cookies</span><span>Tejari Protein</span><span>Hotelsplitter</span><span>Celtic Aer Boutique</span><span>The Boutique Babylon NY</span></div>
+  </div>
+</section>
+
+<section id="match" style="padding-top:30px">
+  <div class="wrap">
+    <div class="match rv">
+      <div>
+        <h2>What do you <span class="hw">need?</span></h2>
+        <p style="color:#f3dada">Tap everything that sounds like you.</p>
+        <div class="chips" id="chips">
+          <button aria-pressed="false" data-k="mgmt">I don't have time to post</button>
+          <button aria-pressed="false" data-k="mgmt">My feed has no strategy</button>
+          <button aria-pressed="false" data-k="ugc">I need content for ads</button>
+          <button aria-pressed="false" data-k="ugc">I need someone on camera</button>
+          <button aria-pressed="false" data-k="event">I have an event coming up</button>
+          <button aria-pressed="false" data-k="event">I'm launching something</button>
+        </div>
+      </div>
+      <div class="result" id="result" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2 class="rv">Let's <span class="hw">talk</span></h2>
+    <a class="mail" id="mail" href="mailto:hannah@byhannahgrace.com?subject=Working%20together">hannah@byhannahgrace.com</a>
+    <div class="row">
+      <a class="btn p" href="https://www.instagram.com/byhannahgracesocials/" target="_blank" rel="noopener">Instagram</a>
+      <a class="btn" href="https://www.linkedin.com/in/hannah-aebli-594910134/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://www.canva.com/design/DAGP19UXVtM/jpFpmTF4j9DaFf5uN_UFCQ/view" target="_blank" rel="noopener">Resume</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><img src="img/lockup.png" alt="By Hannah Grace"><span>Social media management · content creation · New York</span><span>© <span id="yr"></span> By Hannah Grace LLC</span></div></footer>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+$('#yr').textContent=new Date().getFullYear();
+addEventListener('scroll',()=>$('header').classList.toggle('solid',scrollY>40),{passive:true});
+const mb=$('.menu');mb.onclick=()=>{const o=$('#nl').classList.toggle('open');mb.setAttribute('aria-expanded',o)};$$('#nl a').forEach(a=>a.onclick=()=>{$('#nl').classList.remove('open');mb.setAttribute('aria-expanded',false)});
+
+/* hero tilt */
+const hi=$('#hi');if(!calm&&matchMedia('(hover:hover)').matches)$('.hero').addEventListener('pointermove',e=>{const r=hi.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;hi.style.transform=`perspective(900px) rotateY(${x*8}deg) rotateX(${-y*8}deg)`});
+/* reveal + counters */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);e.target.querySelectorAll?.('[data-to]').forEach(count)}),{threshold:.15});
+$$('.rv').forEach(el=>io.observe(el));
+function count(b){const to=+b.dataset.to,d=+(b.dataset.dec||0),suf=b.dataset.suf||'',t0=performance.now(),dur=calm?0:1600;
+ const f=now=>{const k=dur?Math.min(1,(now-t0)/dur):1,v=to*(1-Math.pow(1-k,3));b.textContent=v.toFixed(d)+suf;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+
+/* tabs */
+$$('[role=tab]').forEach(t=>t.onclick=()=>{$$('[role=tab]').forEach(x=>x.setAttribute('aria-selected',x===t));$$('.case').forEach(c=>c.classList.toggle('on',c.id===t.getAttribute('aria-controls')))});
+
+/* rallee files arc */
+const ARC=[['Planting it quietly','Founder stories with subtle hints folded into the normal feed: a busy founder, "something\'s in the works" overlays. Easy to miss unless you were paying attention.'],
+['The build','The account flipped to new colors with no explanation, and two clue threads started: one word a week teasing the product, and anonymous cart and aisle videos teasing the store.'],
+['The countdown','Both threads landed their last clue, the cover images finished revealing the shape, and the founder counted down with the audience: 4 days, 2 days, tomorrow.'],
+['The taste','Launch day in Texas and Florida. Both mysteries solved at once: Rallee tubes on real Walmart shelves, and the founder\'s reaction.'],
+['The wave','Shelfies, real people finding it in stores, and a founder thank-you. Every comment that guessed right got early access.'],
+['The blackout','We disrupted the whole feed. Mid-recap, everything cut to static and went black, and the grid went dark with it. Our audience was "scared" and flooded the comments asking what happened.',1],
+['The comeback','"And you thought we were done??" The posts came back, the colors came back, and the tease pointed to something bigger.'],
+['Going national','The big one: Rallee variety packs in Walmart stores across the country, with a creator push so it felt like people everywhere were spotting it.']];
+let ai=5;function arc(){$('#arc').innerHTML=ARC.map((a,i)=>`<button class="${a[2]?'dark':''}" aria-pressed="${i===ai}" data-i="${i}">${i+1}. ${a[0]}</button>`).join('');$('#phase').innerHTML=`<b>${ARC[ai][0]}</b>${ARC[ai][1]}`;$$('#arc button').forEach(b=>b.onclick=()=>{ai=+b.dataset.i;arc()})}arc();
+/* rallee bars */
+new IntersectionObserver(([e],o)=>{if(e.isIntersecting){$$('#bars i').forEach(i=>i.style.height=i.dataset.h+'%');o.disconnect()}}).observe($('#bars'));
+$$('[role=tab]').forEach(t=>t.addEventListener('click',()=>{if(t.id==='t3')setTimeout(()=>$$('#bars i').forEach(i=>i.style.height=i.dataset.h+'%'),50)}));
+/* before / after */
+$$('[data-ba]').forEach(b=>b.onclick=()=>{const a=b.dataset.ba==='after';$('#baimg').src='img/grid-'+b.dataset.ba+'.jpg';$('#baimg').alt="b.tempt'd Instagram grid "+(a?'after':'before');$$('[data-ba]').forEach(x=>{const on=x===b;x.classList.toggle('p',on);x.setAttribute('aria-pressed',on)})});
+/* finnmas screens */
+$$('.fthumbs button').forEach(b=>b.onclick=()=>{const v=$('#fvid'),im=$('#fimg');$$('.fthumbs button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(b.dataset.v){im.hidden=true;v.hidden=false;v.play().catch(()=>{})}else{v.pause();v.hidden=true;im.hidden=false;im.src='img/'+b.dataset.s+'.jpg';im.alt=b.querySelector('img').alt}});
+
+/* reels */
+const R=[['rallee-intro','Rallee Gummies','Founder intro'],['rallee-popup','Rallee Gummies','Pop Up Grocer'],['kopari','Kopari','UGC ad'],['elenis',"Eleni's Cookies",'Wölffer wine stand'],['o3p','Our Third Place','Event recap'],['adisa','Adisa Studio','Glam Made Easy recap'],['finn-reviews','Finn','Finn Reviews series'],['finn-drive','Finn','Dog food drive'],['tejari','Tejari','Brand video'],['lifestyle','UGC','Lifestyle reel'],['bts','On set','Behind the scenes']];
+const RL=$('#reels'),VS=[];
+const ico=m=>m?'<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4 9h4l5-4v14l-5-4H4zM16 9l5 6m0-6-5 6" stroke="currentColor" stroke-width="2"/></svg>':'<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8M18.5 5.5a8.5 8.5 0 0 1 0 13" fill="none" stroke="currentColor" stroke-width="2"/></svg>';
+R.forEach(([f,n,k])=>{const d=document.createElement('div');d.className='reel';
+ d.innerHTML=`<video muted loop playsinline preload="none" poster="work/${f}.jpg" src="work/${f}.mp4"></video><button class="snd" aria-label="Turn sound on for ${n}">${ico(1)}</button><div class="cap"><b>${n}</b><small>${k}</small></div>`;RL.append(d);
+ const v=d.querySelector('video'),b=d.querySelector('.snd');VS.push([v,b,n]);
+ const play=()=>v.play().catch(()=>{}),stop=()=>{if(v.muted)v.pause()};
+ if(matchMedia('(hover:hover)').matches){d.onmouseenter=play;d.onmouseleave=stop}
+ else new IntersectionObserver(([e])=>{e.isIntersecting?play():v.pause()},{threshold:.6}).observe(d);
+ b.onclick=e=>{e.stopPropagation();const on=v.muted;VS.forEach(([x,y,m])=>{x.muted=true;y.innerHTML=ico(1);y.setAttribute('aria-label','Turn sound on for '+m);if(x!==v)x.pause()});
+  if(on){v.muted=false;play();b.innerHTML=ico(0);b.setAttribute('aria-label','Turn sound off for '+n)}};
+ d.onclick=()=>v.paused?play():v.pause()});
+
+$$('[data-r]').forEach(b=>b.onclick=()=>RL.scrollBy({left:+b.dataset.r*RL.clientWidth*.8,behavior:'smooth'}));
+
+/* need picker */
+const SV={mgmt:['Full social media management','Strategy, content and posting, handled every month, with a calendar you approve first.'],ugc:['UGC content creation','Scroll-stopping videos made for your ads and organic feed, with me on camera.'],event:['On-site event content','I film your event in NYC and you get recaps and stories while it\'s still buzzing.']};
+function pick(){const on=$$('#chips [aria-pressed=true]').map(b=>b.dataset.k),c={};on.forEach(k=>c[k]=(c[k]||0)+1);const top=Object.keys(c).sort((a,b)=>c[b]-c[a]);const r=$('#result');
+ if(!top.length){r.innerHTML='<p class="hw" style="font-size:30px;color:var(--red)">pick a few on the left</p><p style="color:var(--soft)">and i\'ll tell you where to start.</p>';return}
+ const [t,d]=SV[top[0]],also=top.slice(1).map(k=>SV[k][0]);const sub='Hi Hannah! I\'m interested in '+[t,...also].join(' + ');
+ r.innerHTML=`<span class="tag">Start here</span><h3>${t}</h3><p>${d}</p>${also.length?`<p style="margin-top:10px;color:var(--soft)">Plus: ${also.join(', ')}</p>`:''}<a class="btn p" style="margin-top:18px" href="mailto:hannah@byhannahgrace.com?subject=${encodeURIComponent(sub)}">Email me about this</a>`}
+$$('#chips button').forEach(b=>b.onclick=()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');pick()});pick();
+$$('[data-pick]').forEach(a=>a.addEventListener('click',()=>{const t=SV[a.dataset.pick][0];$('#mail').href='mailto:hannah@byhannahgrace.com?subject='+encodeURIComponent('Hi Hannah! I\'m interested in '+t)}));
+</script>
+</body>
+</html>
